@@ -1,0 +1,30 @@
+# Secrets and local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local/demo workbook data
+*.xlsx
+
+# Python artifacts
+**/__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+
+# Node/Vite artifacts
+**/node_modules/
+**/dist/
+
+# Logs and local tooling output
+*.log
+.pytest_cache/
+.coverage
+coverage/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
